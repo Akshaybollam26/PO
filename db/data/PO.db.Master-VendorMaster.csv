@@ -1,0 +1,5 @@
+vm_ID,vm_Code,vm_FirstName,vm_LastName,vm_Address_Street,vm_Address_City,vm_Address_State,vm_Address_Country,vm_Address_PostalCode,vm_GSTNo,vm_ContactPerson,vm_Phone,vm_Email,vm_PaymentTerms,vm_is_active,createdAt,createdBy,modifiedAt,modifiedBy
+VM-001,VND001,John,Doe,123 Main St,New York,NY,USA,10001,GSTIN001,Jane Smith,555-1234,john.doe@example.com,30 days,Active,2024-01-01T08:00:00Z,admin,2024-01-02T09:00:00Z,system
+VM-002,VND002,Alice,Smith,456 Oak Ave,Los Angeles,CA,USA,90001,GSTIN002,Bob Johnson,555-5678,alice.smith@example.com,45 days,Active,2024-01-03T08:15:00Z,admin,2024-01-04T09:05:00Z,system
+VM-003,VND003,Robert,Brown,789 Pine Rd,Chicago,IL,USA,60601,GSTIN003,Susan Lee,555-9012,robert.brown@example.com,30 days,Inactive,2024-02-01T07:50:00Z,admin,2024-02-02T08:30:00Z,system
+VM-004,VND004,Emily,Johnson,321 Maple St,Houston,TX,USA,77001,GSTIN004,Michael Clark,555-3456,emily.johnson@example.com,60 days,Active,2024-03-01T09:20:00Z,admin,2024-03-02T09:45:00Z,system

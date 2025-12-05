@@ -1,0 +1,5 @@
+mm_ID,mm_Code,mm_Descriprion,mm_MaterialType_raw_material,mm_MaterialType_service,mm_MaterialType_others,mm_UoM_UoM,mm_StandardPrice,mm_GST,mm_is_active,createdAt,createdBy,modifiedAt,modifiedBy
+MAT-001,STP2,Steel Pipe 2 inch,1,0,0,KG,120,18,Y,2024-01-05T08:00:00Z,admin,2024-01-10T09:00:00Z,system
+MAT-002,CEM50,Cement 50kg Bag,1,0,0,BAG,300,12,Y,2024-01-06T08:15:00Z,admin,2024-01-10T09:05:00Z,system
+MAT-003,CONS-H,Consulting Service (Hours),0,1,0,HOUR,1500,18,Y,2024-02-15T07:50:00Z,admin,2024-03-05T07:20:00Z,system
+MAT-004,MISC,Miscellaneous Supplies,0,0,1,EA,50,5,Y,2024-03-01T09:20:00Z,admin,2024-03-12T09:45:00Z,system

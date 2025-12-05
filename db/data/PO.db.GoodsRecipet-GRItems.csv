@@ -1,0 +1,6 @@
+GRItemID,GRID_GRID,POItemReference_POItemID,ReceivedQuantity,UoM,BatchNumber,Remarks,createdAt,createdBy,modifiedAt,modifiedBy
+GRI-001,GR-001,POI-001,50,KG,BATCH-001,Partial delivery,2024-01-15T08:15:00Z,admin,2024-01-15T09:00:00Z,system
+GRI-002,GR-001,POI-002,50,BAG,BATCH-002,First shipment,2024-01-15T08:20:00Z,admin,2024-01-15T09:05:00Z,system
+GRI-003,GR-002,POI-003,200,KG,BATCH-003,Full delivery,2024-02-20T09:20:00Z,admin,2024-02-21T10:40:00Z,manager1
+GRI-004,GR-003,POI-004,40,HOUR,BATCH-004,Service hours,2024-03-10T08:00:00Z,admin,2024-03-10T08:35:00Z,system
+GRI-005,GR-004,POI-005,25,EA,BATCH-005,Miscellaneous supplies,2024-03-25T09:45:00Z,admin,2024-03-26T10:10:00Z,finance

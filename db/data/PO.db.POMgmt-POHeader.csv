@@ -1,0 +1,5 @@
+POID,PONumber,Vendor_vm_ID,PO_CompanyCode,PO_Org,PO_Currency_cuky,PO_DocumentDate,PO_DeliveryDate,PO_PaymentTerms_term,TotalPOValue,Status,PO_Approved_po_approved_by,PO_Approved_po_approved_at,Remarks,createdAt,createdBy,modifiedAt,modifiedBy
+PO-001,PO1001,VM-001,CC01,ORG01,USD,2024-01-10,2024-01-20,30 days,15000,Draft,John Manager,2024-01-11,First PO,2024-01-10T08:00:00Z,admin,2024-01-11T09:00:00Z,system
+PO-002,PO1002,VM-002,CC01,ORG01,USD,2024-02-15,2024-02-25,45 days,30000,Draft,Alice Supervisor,2024-02-16,Second PO,2024-02-15T07:50:00Z,admin,2024-02-16T08:30:00Z,system
+PO-003,PO1003,VM-003,CC02,ORG02,EUR,2024-03-05,2024-03-15,30 days,60000,Approved,Robert Manager,2024-03-06,Third PO,2024-03-05T09:20:00Z,admin,2024-03-06T09:45:00Z,system
+PO-004,PO1004,VM-004,CC02,ORG02,EUR,2024-03-20,2024-03-30,60 days,12500,Draft,Emily Supervisor,2024-03-21,Fourth PO,2024-03-20T08:15:00Z,admin,2024-03-21T09:00:00Z,system
