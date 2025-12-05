@@ -1,0 +1,12 @@
+-> npm init
+-> npm i express @sap/cds-dk @cap-js/sqlite dotenv
+-> mkdir db
+-> mkdir srv
+-> mkdir app
+ 
+->git init
+->git status
+->git add
+->git status
+->git commit -m "Initial commit"
+->git status
